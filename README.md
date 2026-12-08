@@ -1,12 +1,16 @@
 # [Gamebeast](https://gamebeast.gg/) Unity SDK
-*Documentation: https://docs.gamebeast.gg/*
+
+Add analytics, experiments, and remote config to your Unity game in one step.
+
+In Unity, open **Window > Package Manager**, press **+**, choose **Add package from git URL**, and paste:
+
+```
+https://github.com/GamebeastGG/UnitySDK.git
+```
+
+Docs: https://docs.gamebeast.gg/sdk/unity. AI agents can set it up for you through the [Gamebeast MCP server](https://docs.gamebeast.gg/docs/mcp).
 
 Client SDK for the Unity engine. This first version ships **Engagement Markers**, **Remote Configurations**, **Experiments** and **Cohorts**; more Gamebeast features will follow in the same module structure.
-
-## What is Gamebeast?
-Gamebeast specializes in providing real-time analytics and tools for user engagement, allowing developers to make data-driven decisions to enhance their games.
-
-From the Gamebeast dashboard, developers can automatically detect player pain points and make live updates to their experience. By making adjustments that are seamless to their users, the experience is optimized for engagement - creating a boost in developer revenue.
 
 ## Installation
 1. Sign up at https://dashboard.gamebeast.gg/ and grab your project API key.
