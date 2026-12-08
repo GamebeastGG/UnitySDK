@@ -3,13 +3,26 @@
   "displayName": "Gamebeast SDK",
   "version": "1.0.0",
   "unity": "2021.3",
-  "description": "Client SDK for Gamebeast",
-  "documentationUrl" : "https://docs.gamebeast.gg",
-  "keywords": ["analytics", "remote-config", "ab-testing", "liveops"],
+  "description": "Add analytics, experiments, and remote config to your Unity game with Gamebeast: batched analytics markers, remote configurations evaluated per user, A/B test assignments, and cohort checks.",
+  "documentationUrl": "https://docs.gamebeast.gg/sdk/unity",
+  "keywords": [
+    "analytics",
+    "product-analytics",
+    "game-analytics",
+    "remote-config",
+    "ab-testing",
+    "experiments",
+    "liveops",
+    "mcp"
+  ],
   "author": {
     "name": "Gamebeast, Inc.",
     "email": "support@gamebeast.gg",
     "url": "https://gamebeast.gg"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GamebeastGG/UnitySDK.git"
   },
   "dependencies": {
     "com.unity.nuget.newtonsoft-json": "3.2.1"
