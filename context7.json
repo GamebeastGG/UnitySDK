@@ -1,0 +1,15 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Gamebeast Unity SDK",
+  "description": "Gamebeast for apps, websites, and games built with Unity: analytics markers, remote configurations evaluated per user, A/B test experiments, and cohorts, through the GamebeastSdk entry point. Installs as a UPM package from a git URL.",
+  "folders": [],
+  "excludeFolders": ["Runtime/Internal", "Editor"],
+  "excludeFiles": ["STORE_LISTING.md"],
+  "rules": [
+    "Install the SDK through Package Manager with the git URL https://github.com/GamebeastGG/UnitySDK.git.",
+    "Call GamebeastSdk.Setup once at startup, or use a GamebeastSettings asset at Resources/GamebeastSettings for no-code setup.",
+    "Configuration paths start with the configuration alias, for example \"ConfigA.PlayerSpeed\". Read values inside Configs.OnReady or with Configs.Observe.",
+    "Send analytics events with GamebeastSdk.Markers.SendMarker(markerType, value).",
+    "Call GamebeastSdk.Identify(id) after login and GamebeastSdk.ResetIdentity() after logout."
+  ]
+}
